@@ -1,25 +1,122 @@
 {
  "_comment": "Эмодзи команд для текста постов. custom_id заполняется, только если боту доступны кастомные эмодзи (см. README). Иначе используется обычный emoji.",
- "Vitality": {"emoji": "🐝", "custom_id": ""},
- "Falcons": {"emoji": "🦅", "custom_id": ""},
- "Natus Vincere": {"emoji": "💛", "custom_id": "", "aliases": ["NAVI", "Na'Vi"]},
- "Spirit": {"emoji": "🐉", "custom_id": "", "aliases": ["Team Spirit"]},
- "MOUZ": {"emoji": "🐭", "custom_id": "", "aliases": ["mousesports"]},
- "FURIA": {"emoji": "🐆", "custom_id": ""},
- "G2": {"emoji": "⚔️", "custom_id": "", "aliases": ["G2 Esports"]},
- "FaZe": {"emoji": "🌀", "custom_id": "", "aliases": ["FaZe Clan"]},
- "Team Liquid": {"emoji": "💧", "custom_id": "", "aliases": ["Liquid"]},
- "Astralis": {"emoji": "⭐", "custom_id": ""},
- "Heroic": {"emoji": "🛡️", "custom_id": ""},
- "Virtus.pro": {"emoji": "🐻", "custom_id": "", "aliases": ["VP"]},
- "The MongolZ": {"emoji": "🐎", "custom_id": "", "aliases": ["MongolZ"]},
- "Aurora": {"emoji": "🌅", "custom_id": ""},
- "Eternal Fire": {"emoji": "🔥", "custom_id": ""},
- "paiN": {"emoji": "🖤", "custom_id": "", "aliases": ["paiN Gaming"]},
- "3DMAX": {"emoji": "🇫🇷", "custom_id": ""},
- "Legacy": {"emoji": "🇧🇷", "custom_id": ""},
- "BetBoom": {"emoji": "💥", "custom_id": "", "aliases": ["BetBoom Team"]},
- "Complexity": {"emoji": "⭐", "custom_id": ""},
- "GamerLegion": {"emoji": "🦁", "custom_id": ""},
- "B8": {"emoji": "🇺🇦", "custom_id": ""}
+ "Vitality": {
+  "emoji": "🐝",
+  "custom_id": "5273840396307311020"
+ },
+ "Falcons": {
+  "emoji": "🦅",
+  "custom_id": "5273843677662327484"
+ },
+ "Natus Vincere": {
+  "emoji": "💛",
+  "custom_id": "5271758887651947998",
+  "aliases": [
+   "NAVI",
+   "Na'Vi"
+  ]
+ },
+ "Spirit": {
+  "emoji": "🐉",
+  "custom_id": "5273844914612908520",
+  "aliases": [
+   "Team Spirit"
+  ]
+ },
+ "MOUZ": {
+  "emoji": "🐭",
+  "custom_id": "5274038901105798727",
+  "aliases": [
+   "mousesports"
+  ]
+ },
+ "FURIA": {
+  "emoji": "🐆",
+  "custom_id": "5273914493083105286"
+ },
+ "G2": {
+  "emoji": "⚫",
+  "custom_id": "5273892305282050363",
+  "aliases": [
+   "G2 Esports"
+  ]
+ },
+ "FaZe": {
+  "emoji": "🔴",
+  "custom_id": "5274027944644230325",
+  "aliases": [
+   "FaZe Clan"
+  ]
+ },
+ "Team Liquid": {
+  "emoji": "💧",
+  "custom_id": "5273849278299680237",
+  "aliases": [
+   "Liquid"
+  ]
+ },
+ "Astralis": {
+  "emoji": "⭐",
+  "custom_id": "5274106460941366495"
+ },
+ "Heroic": {
+  "emoji": "🦸",
+  "custom_id": "5274091596059552656"
+ },
+ "Virtus.pro": {
+  "emoji": "🏅",
+  "custom_id": "5273896505760067025",
+  "aliases": [
+   "VP"
+  ]
+ },
+ "The MongolZ": {
+  "emoji": "🔥",
+  "custom_id": "5274030427135324531",
+  "aliases": [
+   "MongolZ"
+  ]
+ },
+ "Aurora": {
+  "emoji": "🌌",
+  "custom_id": "5274209883753851607"
+ },
+ "Eternal Fire": {
+  "emoji": "🔥",
+  "custom_id": "5271777373191191176"
+ },
+ "paiN": {
+  "emoji": "🟣",
+  "custom_id": "5273928138194202719",
+  "aliases": [
+   "paiN Gaming"
+  ]
+ },
+ "3DMAX": {
+  "emoji": "🎯",
+  "custom_id": "5274194447641394201"
+ },
+ "Legacy": {
+  "emoji": "🇧🇷",
+  "custom_id": ""
+ },
+ "BetBoom": {
+  "emoji": "💥",
+  "custom_id": "",
+  "aliases": [
+   "BetBoom Team"
+  ]
+ },
+ "Complexity": {
+  "emoji": "⭐",
+  "custom_id": ""
+ },
+ "GamerLegion": {
+  "emoji": "🦁",
+  "custom_id": ""
+ },
+ "B8": {
+  "emoji": "🇺🇦",
+  "custom_id": ""
+ }
 }
