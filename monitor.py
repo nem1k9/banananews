@@ -45,6 +45,9 @@ FEEDS = [
     ("Интервью/цитаты", GNEWS + "(CS2+OR+HLTV)+(interview+OR+said+OR+says+OR+reveals+OR+CEO)+when:1d",
      lambda it: CSKW.search(it["title"]) and not re.search(r"Betting|Prediction|Tip", it["title"], re.I)),
     ("Steam (Valve)","https://store.steampowered.com/feeds/news/app/730/?l=russian", None),
+    # GosuGamers и RU.CSGO: прямых RSS нет, берём через Google News
+    ("GosuGamers / RU.CSGO", GNEWS + "(site:gosugamers.net+OR+site:csgo.com)+CS2+when:1d",
+     lambda it: CSKW.search(it["title"]) and not re.search(r"Betting|Prediction|Tip|прогноз|ставк", it["title"], re.I)),
 ]
 
 
