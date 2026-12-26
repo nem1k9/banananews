@@ -1,47 +1,5 @@
 [
  {
-  "id": 89,
-  "at": "2026-11-17T13:50:14+00:00",
-  "privacy": "SELF_ONLY",
-  "privacy_options": [
-   "FOLLOWER_OF_CREATOR",
-   "MUTUAL_FOLLOW_FRIENDS",
-   "SELF_ONLY"
-  ],
-  "response": {
-   "data": {
-    "publish_id": "v_pub_file~v2-1.7709136847998421010",
-    "upload_url": "https://open-upload-sg.tiktokapis.com/upload?upload_id=7709136847998437394&upload_token=029847ff-f482-b12b-8fdc-448d72feb3f7"
-   },
-   "error": {
-    "code": "ok",
-    "message": "",
-    "log_id": "20261117215009F3FFFF8FA97EE4795936"
-   }
-  }
- },
- {
-  "id": 91,
-  "at": "2026-11-20T13:33:56+00:00",
-  "privacy": "SELF_ONLY",
-  "privacy_options": [
-   "FOLLOWER_OF_CREATOR",
-   "MUTUAL_FOLLOW_FRIENDS",
-   "SELF_ONLY"
-  ],
-  "response": {
-   "data": {
-    "publish_id": "v_pub_file~v2-1.7710246191360067636",
-    "upload_url": "https://open-upload-sg.tiktokapis.com/upload?upload_id=7710246191360084020&upload_token=777c0c93-f501-dd64-35cc-d8aa03b3aeb5"
-   },
-   "error": {
-    "code": "ok",
-    "message": "",
-    "log_id": "20261120213352F28635CBA1162BBF892E"
-   }
-  }
- },
- {
   "id": 92,
   "at": "2026-11-20T13:35:29+00:00",
   "privacy": "SELF_ONLY",
@@ -1046,6 +1004,48 @@
     "code": "ok",
     "message": "",
     "log_id": "20261226235325177EEFB3F25C380E0543"
+   }
+  }
+ },
+ {
+  "id": 241,
+  "at": "2026-12-26T20:24:47+00:00",
+  "privacy": "SELF_ONLY",
+  "privacy_options": [
+   "FOLLOWER_OF_CREATOR",
+   "MUTUAL_FOLLOW_FRIENDS",
+   "SELF_ONLY"
+  ],
+  "response": {
+   "data": {
+    "publish_id": "v_pub_file~v2-1.7723711164118632449",
+    "upload_url": "https://open-upload-sg.tiktokapis.com/upload?upload_id=7723711164118648833&upload_token=ad9530e2-dab7-c284-5553-27e118accdac"
+   },
+   "error": {
+    "code": "ok",
+    "message": "",
+    "log_id": "20261227042444EC0953B46333DA1EB44A"
+   }
+  }
+ },
+ {
+  "id": 242,
+  "at": "2026-12-26T20:26:22+00:00",
+  "privacy": "SELF_ONLY",
+  "privacy_options": [
+   "FOLLOWER_OF_CREATOR",
+   "MUTUAL_FOLLOW_FRIENDS",
+   "SELF_ONLY"
+  ],
+  "response": {
+   "data": {
+    "publish_id": "v_pub_file~v2-1.7723711534366574598",
+    "upload_url": "https://open-upload-sg.tiktokapis.com/upload?upload_id=7723711534366590982&upload_token=5bbc22e4-4a0b-070a-5a4c-a9ce55212b00"
+   },
+   "error": {
+    "code": "ok",
+    "message": "",
+    "log_id": "20261227042618DAE4E1F2DB2382F54F96"
    }
   }
  }
