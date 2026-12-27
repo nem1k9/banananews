@@ -1,0 +1,23 @@
+[
+ {
+  "id": 250,
+  "image": "tiktok/250.jpg",
+  "lead": "Онлайн CS2 вырос впервые за 10 месяцев",
+  "video": "/home/runner/work/banananews/banananews/out/photo_250.mp4",
+  "category": "news"
+ },
+ {
+  "id": 255,
+  "image": "tiktok/255.jpg",
+  "lead": "Аналитик Spirit поддержал zont1x после перевода в запас",
+  "video": "/home/runner/work/banananews/banananews/out/photo_255.mp4",
+  "category": "quote"
+ },
+ {
+  "id": 256,
+  "image": "tiktok/256.jpg",
+  "lead": "CEO BC.Game: s1mple и kyousuke не будут играть вместе",
+  "video": "/home/runner/work/banananews/banananews/out/photo_256.mp4",
+  "category": "quote"
+ }
+]
