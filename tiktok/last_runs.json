@@ -1,26 +1,5 @@
 [
  {
-  "id": 191,
-  "at": "2026-11-26T10:01:28+00:00",
-  "privacy": "SELF_ONLY",
-  "privacy_options": [
-   "FOLLOWER_OF_CREATOR",
-   "MUTUAL_FOLLOW_FRIENDS",
-   "SELF_ONLY"
-  ],
-  "response": {
-   "data": {
-    "publish_id": "v_pub_file~v2-1.7712418082475591701",
-    "upload_url": "https://open-upload-sg.tiktokapis.com/upload?upload_id=7712418082475608085&upload_token=3e4807b8-8309-f6e3-6516-d1853654480c"
-   },
-   "error": {
-    "code": "ok",
-    "message": "",
-    "log_id": "2026112618012689BB206671C4CD22BC73"
-   }
-  }
- },
- {
   "id": 192,
   "at": "2026-11-26T10:03:01+00:00",
   "privacy": "SELF_ONLY",
@@ -1042,6 +1021,27 @@
     "code": "ok",
     "message": "",
     "log_id": "2026123010120708995F68657FC5B581C5"
+   }
+  }
+ },
+ {
+  "id": 291,
+  "at": "2026-12-30T09:51:02+00:00",
+  "privacy": "SELF_ONLY",
+  "privacy_options": [
+   "FOLLOWER_OF_CREATOR",
+   "MUTUAL_FOLLOW_FRIENDS",
+   "SELF_ONLY"
+  ],
+  "response": {
+   "data": {
+    "publish_id": "v_pub_file~v2-1.7725032269225314356",
+    "upload_url": "https://open-upload-sg.tiktokapis.com/upload?upload_id=7725032269225330740&upload_token=854ebe85-0af1-841d-3cca-2fb440cca225"
+   },
+   "error": {
+    "code": "ok",
+    "message": "",
+    "log_id": "202612301750592F4416F82245C6D01E2A"
    }
   }
  }
