@@ -676,5 +676,23 @@
 "day": "2026-12-31",
 "publish_id": "v_pub_file~v2-1.7725494894172571666",
 "privacy": "SELF_ONLY"
+},
+{
+"id": 312,
+"day": "2027-01-01",
+"publish_id": "v_pub_file~v2-1.7725593620706838549",
+"privacy": "SELF_ONLY"
+},
+{
+"id": 313,
+"day": "2027-01-01",
+"publish_id": "v_pub_file~v2-1.7725594004963772468",
+"privacy": "SELF_ONLY"
+},
+{
+"id": 315,
+"day": "2027-01-01",
+"publish_id": "v_pub_file~v2-1.7725594523132266517",
+"privacy": "SELF_ONLY"
 }
 ]
