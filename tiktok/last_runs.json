@@ -1,68 +1,5 @@
 [
  {
-  "id": 212,
-  "at": "2026-11-27T13:06:30+00:00",
-  "privacy": "SELF_ONLY",
-  "privacy_options": [
-   "FOLLOWER_OF_CREATOR",
-   "MUTUAL_FOLLOW_FRIENDS",
-   "SELF_ONLY"
-  ],
-  "response": {
-   "data": {
-    "publish_id": "v_pub_file~v2-1.7712836821536835590",
-    "upload_url": "https://open-upload-sg.tiktokapis.com/upload?upload_id=7712836821536851974&upload_token=29691455-0f24-e3c6-1a3b-9d1bccad6769"
-   },
-   "error": {
-    "code": "ok",
-    "message": "",
-    "log_id": "202611272106272A7CCA2C4320E0FD4380"
-   }
-  }
- },
- {
-  "id": 213,
-  "at": "2026-11-27T13:08:05+00:00",
-  "privacy": "SELF_ONLY",
-  "privacy_options": [
-   "FOLLOWER_OF_CREATOR",
-   "MUTUAL_FOLLOW_FRIENDS",
-   "SELF_ONLY"
-  ],
-  "response": {
-   "data": {
-    "publish_id": "v_pub_file~v2-1.7712837181206792244",
-    "upload_url": "https://open-upload-sg.tiktokapis.com/upload?upload_id=7712837181206808628&upload_token=719753b6-6b67-6613-b946-ea34e836431e"
-   },
-   "error": {
-    "code": "ok",
-    "message": "",
-    "log_id": "20261127210801396BAD065044E1066615"
-   }
-  }
- },
- {
-  "id": 218,
-  "at": "2026-11-27T22:20:25+00:00",
-  "privacy": "SELF_ONLY",
-  "privacy_options": [
-   "FOLLOWER_OF_CREATOR",
-   "MUTUAL_FOLLOW_FRIENDS",
-   "SELF_ONLY"
-  ],
-  "response": {
-   "data": {
-    "publish_id": "v_pub_file~v2-1.7712979136856999944",
-    "upload_url": "https://open-upload-sg.tiktokapis.com/upload?upload_id=7712979136857016328&upload_token=ab70b37d-1f77-d4ef-e2f9-53a8a2052f36"
-   },
-   "error": {
-    "code": "ok",
-    "message": "",
-    "log_id": "2026112806202346A45AAE8F6D5ED4809A"
-   }
-  }
- },
- {
   "id": 219,
   "at": "2026-11-27T22:21:58+00:00",
   "privacy": "SELF_ONLY",
@@ -1042,6 +979,69 @@
     "code": "ok",
     "message": "",
     "log_id": "2026123108031009A43576B22FE512152D"
+   }
+  }
+ },
+ {
+  "id": 307,
+  "at": "2026-12-31T15:43:33+00:00",
+  "privacy": "SELF_ONLY",
+  "privacy_options": [
+   "FOLLOWER_OF_CREATOR",
+   "MUTUAL_FOLLOW_FRIENDS",
+   "SELF_ONLY"
+  ],
+  "response": {
+   "data": {
+    "publish_id": "v_pub_file~v2-1.7725493899498620936",
+    "upload_url": "https://open-upload-sg.tiktokapis.com/upload?upload_id=7725493899498637320&upload_token=22557dbb-24bc-4719-31a0-2ab8f94346c2"
+   },
+   "error": {
+    "code": "ok",
+    "message": "",
+    "log_id": "20261231234329084537F2D53098236A10"
+   }
+  }
+ },
+ {
+  "id": 308,
+  "at": "2026-12-31T15:45:06+00:00",
+  "privacy": "SELF_ONLY",
+  "privacy_options": [
+   "FOLLOWER_OF_CREATOR",
+   "MUTUAL_FOLLOW_FRIENDS",
+   "SELF_ONLY"
+  ],
+  "response": {
+   "data": {
+    "publish_id": "v_pub_file~v2-1.7725494341908858887",
+    "upload_url": "https://open-upload-sg.tiktokapis.com/upload?upload_id=7725494341908875271&upload_token=cb6968ab-5bda-07fc-d822-bef828ea8ca5"
+   },
+   "error": {
+    "code": "ok",
+    "message": "",
+    "log_id": "20261231234503DDF89FAE1F63891F6D1A"
+   }
+  }
+ },
+ {
+  "id": 309,
+  "at": "2026-12-31T15:46:40+00:00",
+  "privacy": "SELF_ONLY",
+  "privacy_options": [
+   "FOLLOWER_OF_CREATOR",
+   "MUTUAL_FOLLOW_FRIENDS",
+   "SELF_ONLY"
+  ],
+  "response": {
+   "data": {
+    "publish_id": "v_pub_file~v2-1.7725494894172571666",
+    "upload_url": "https://open-upload-sg.tiktokapis.com/upload?upload_id=7725494894172588050&upload_token=23055228-03f3-d6df-79cd-f028995873de"
+   },
+   "error": {
+    "code": "ok",
+    "message": "",
+    "log_id": "20261231234637C82FBDB3AABDE8608497"
    }
   }
  }
